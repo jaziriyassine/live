@@ -2,20 +2,281 @@
   "channels": [
     {
       "id": 1,
-      "name": "قناة تجريبية 1",
+      "name": "ALWAN SPORT 1",
       "type": "hls",
-      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "url": "https://tessss.yusf-dara1000.workers.dev/bein1.m3u8",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://183.giatvcdn.com/giatv/giatv-yusfstorea2/yusfstorea2/chunks.m3u8",
+        "https://183.bozztv.com/giatv/giatv-avasoport/avasoport/playlist.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/yusfstorenrtspo/chunks.m3u8?lb_backend_hint=6"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ALWAN SPORT 2",
+      "type": "hls",
+      "url": "https://lbgo.bozztv.com/ssh101/ssh101/yusfdara1371523/chunks.m3u8",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/avasport123/chunks.m3u8",
+        "https://ameditv.ai.studio/api/proxy?url=https://blcco.linkip.org/live/3460_.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan6websitealwanlive6/chunks.m3u8"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ALWAN SPORT 3",
+      "type": "hls",
+      "url": "https://lbgo.bozztv.com/ssh101/ssh101/yusfdara1371524/chunks.m3u8",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan3websitealwanlive2/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan3websitealwanlive2/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ALWAN SPORT 4",
+      "type": "hls",
+      "url": "https://lbgo.bozztv.com/ssh101/ssh101/avasport123/chunks.m3u8",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan4websitealwanlive2/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan4websitealwanlive2/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "ALWAN SPORT 5",
+      "type": "hls",
+      "url": "https://ancient-brook-4c40.jegr-jafr123.workers.dev/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/c0SRpXiS7CTLEugVirw4otUVSV_spbkA5-jnYTmpA4sUuTFWYcWwI7jQ5IYhFP5LXKkQ4zasZn74-x8Wv0FZYg/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ183MjBwMzBfMTAiLCJIZWlnaHQiOjcyMCwiS2JwcyI6Mjc1MCwiV2lkdGgiOjEyODB9.ldktM4fCFRfkP4ZEBfZPKtlAUNAcTPkoz994YJAzWpE/dynamic_playlist.m3u8?type=live",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan5websitealwanlive5/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan5websitealwanlive2/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "ALWAN SPORT 6",
+      "type": "hls",
+      "url": "https://ancient-brook-4c40.jegr-jafr123.workers.dev/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/piCwtvWjqmtjEd1lF4U6kytw9PxvDsP5S4JIDFqzxLIok4YP-abtPQQ-5jFjBjj9ot-_5A8RIJh3asFdP80HjQ/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ183MjBwMzBfMTAiLCJIZWlnaHQiOjcyMCwiS2JwcyI6Mjc1MCwiV2lkdGgiOjEyODB9.ldktM4fCFRfkP4ZEBfZPKtlAUNAcTPkoz994YJAzWpE/dynamic_playlist.m3u8?type=live",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://nawxxxxxxxxxxxxxxxxxxxx.yusf-dara1000.workers.dev/falcone1/index.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan6websitealwanlive6/chunks.m3u8",
+        "https://lbgo.bozztv.com/ssh101/ssh101/alwan6websitealwanlive6/chunks.m3u8",
+        "https://hidden-water-bf2b.emana-ahmad11-eeb.workers.dev/playlist.m3u8?url=https://ok.ru/video/17384839782073"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "ALWAN SPORT 7",
+      "type": "hls",
+      "url": "https://maten-tv-proxy.matenarif2.workers.dev/playlist.m3u8?url=https://ok.ru/video/16523148860981",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://nawxxxxxxxxxxxxxxxxxxxx.yusf-dara1000.workers.dev/falcone1/index.m3u8"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "ALWAN SPORT 8",
+      "type": "hls",
+      "url": "https://ameditv.ai.studio/api/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/cZvRNpyhu0XHzkGqKKaJzIqadoXMIDs4usw58wXS90tf1_eUQ9UHD2lb0w4e0oMssvI0QAUSy_mS-GsGyrqlow/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ18xMDgwcDMwXzEwIiwiSGVpZ2h0IjoxMDgwLCJLYnBzIjo1NTAwLCJXaWR0aCI6MTkyMH0.OImMZabKYJ0cs9CnIapU-4aBk6KNBiJxi1hh-6l4BZ4/dynamic_delta.m3u8?type=live",
+      "logo": null,
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8",
+        "https://ameditv.ai.studio/api/proxy?url=https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "NRT SPORT",
+      "type": "hls",
+      "url": "https://streams.rooter.gg/hls/db2caa46259e519b3763af9390b2aa0a/hd720.m3u8",
       "logo": null,
       "servers": []
     },
     {
-      "id": 2,
-      "name": "قناة تجريبية 2",
+      "id": 10,
+      "name": "ld sport chaker",
       "type": "hls",
-      "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
-      "logo": null,
+      "url": "https://183.giatvcdn.com/giatv/giatv-yusfstoreldsport2/yusfstoreldsport2/chunks.m3u8",
+      "logo": "https://i.postimg.cc/2S324ZJM/photo-2026-11-25-16-50-49.jpg",
+      "servers": []
+    },
+    {
+      "id": 11,
+      "name": "AVA SPORT",
+      "type": "hls",
+      "url": "https://183.giatvcdn.com/giatv/giatv-yusfstoreavasport/yusfstoreavasport/chunks.m3u8",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2023/12/ava-sport.png",
+      "servers": []
+    },
+    {
+      "id": 12,
+      "name": "NRT SPORT",
+      "type": "hls",
+      "url": "https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/chunks.m3u8",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",
+      "servers": []
+    },
+    {
+      "id": 13,
+      "name": "ASO SPORT",
+      "type": "hls",
+      "url": "https://tessss.yusf-dara1000.workers.dev/aso.m3u8",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2024/05/ASO-Sport.png",
+      "servers": []
+    },
+    {
+      "id": 14,
+      "name": "FALCON EYE 1",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/falcon-1-1.png",
+      "servers": []
+    },
+    {
+      "id": 15,
+      "name": "FALCON EYE 2",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/falcon-1-1.png",
+      "servers": []
+    },
+    {
+      "id": 16,
+      "name": "FALCON EYE 3",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png",
+      "servers": [
+        "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Thamanya 1",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_1hevc/index.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7TbCxHPFoKfGXe5E9p6aEF4fpW3LFlqfIx2X90SaGLtLpbmfqaht5bCkx&s=10",
+      "servers": []
+    },
+    {
+      "id": 18,
+      "name": "Thamanya 2",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7TbCxHPFoKfGXe5E9p6aEF4fpW3LFlqfIx2X90SaGLtLpbmfqaht5bCkx&s=10",
+      "servers": []
+    },
+    {
+      "id": 19,
+      "name": "Thamanya 3",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_3hevc/index.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7TbCxHPFoKfGXe5E9p6aEF4fpW3LFlqfIx2X90SaGLtLpbmfqaht5bCkx&s=10",
+      "servers": []
+    },
+    {
+      "id": 20,
+      "name": "Iraqia Sport HD",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com//live/ar/iq/unit/iraqia_sport_hd/index.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3chB5z6Zh5RtDzEm_E4MD0fYa-2MSJw_wx8K2YA9dgw&s=10",
+      "servers": []
+    },
+    {
+      "id": 21,
+      "name": "Alkass 1",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6spcs5uDAKgEOKHEQDtMkCOKWv-yUZ2t2oMZZhTlmQg&s=10",
+      "servers": []
+    },
+    {
+      "id": 22,
+      "name": "Alkass 2",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Vu_3tofPth8flxYx2T6i9ApPAa2ev3_k2sJUjd8IgQ&s=10",
+      "servers": []
+    },
+    {
+      "id": 23,
+      "name": "Alkass 3",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://hyawq.xyz:80/live/07754787695/1900180077/358220.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAswQDcwWUTWZZG12m_ZSk1CqRYuIDT4oMA0y7wZfew&s=10",
+      "servers": []
+    },
+    {
+      "id": 24,
+      "name": "Abu Dhabi Sports 1 HD",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8d_agWCMDd4iOFsthSbMWQl5UEbq3RXcbQO7XoVhD9Q&s=10",
+      "servers": []
+    },
+    {
+      "id": 25,
+      "name": "Abu Dhabi Sports 2 HD",
+      "type": "hls",
+      "url": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6IALTUlo6tNYwVaR-KdiuJ5wdf2B2Xn-vbL1WBvsBbTcS5unguAOboK0&s=10",
+      "servers": []
+    },
+    {
+      "id": 26,
+      "name": "ڕاستەوخۆ؛ گازی باکوور- گەرمە بەکۆمێنتاریی ڕاستی میهرەبانی",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/6oGg2PgUN6A?autoplay=1&mute=1&playsinline=1",
+      "logo": "https://i.ytimg.com/vi/iGdKK1jtnuc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCIpqjPHReuc4qopDNaE7uBT_mGZg",
+      "servers": []
+    },
+    {
+      "id": 27,
+      "name": "مباشر: غاز الشمال - الكرمة | دوري نجوم العراق (الجولة 15) | المعلق: عباس الميالي",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/9xZyyeh6yk4?autoplay=1&mute=1&playsinline=1",
+      "logo": "https://img.youtube.com/vi/9xZyyeh6yk4/hqdefault.jpg",
+      "servers": []
+    },
+    {
+      "id": 28,
+      "name": "LIVE 1",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/JZfX6-a5jqU?autoplay=1&mute=1&playsinline=1",
+      "logo": "https://img.youtube.com/vi/JZfX6-a5jqU/hqdefault.jpg",
+      "servers": []
+    },
+    {
+      "id": 29,
+      "name": "LIVE 2",
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/H-poQrjVli4?autoplay=1&mute=1&playsinline=1",
+      "logo": "https://img.youtube.com/vi/H-poQrjVli4/hqdefault.jpg",
       "servers": []
     }
   ],
-  "external_links": {}
+  "external_links": {
+    "telegram": "https://t.me/+90LPYfhU7QU5Y2My"
+  }
 }
