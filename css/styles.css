@@ -14,3 +14,5 @@ input{width:100%}
 #list{display:grid;gap:8px;margin-top:10px;max-height:70vh;overflow:auto}
 #list button{text-align:start}
 @media(max-width:800px){main{grid-template-columns:1fr}}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+#list img{width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-inline-end:8px}

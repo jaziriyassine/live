@@ -16,7 +16,17 @@ function button(label, active, onClick) {
 }
 
 export function renderList(channels, current, onSelect) {
-  const items = channels.map(c => button(c.name, c === current, () => onSelect(c)));
+  const items = channels.map(c => {
+    const item = button(c.name, c === current, () => onSelect(c));
+    if (c.logo) {
+      const img = document.createElement('img');
+      img.src = c.logo;
+      img.alt = '';
+      img.addEventListener('error', () => img.remove());
+      item.prepend(img);
+    }
+    return item;
+  });
   $('list').replaceChildren(...items);
   if (!items.length) $('list').textContent = 'لا توجد قنوات';
 }

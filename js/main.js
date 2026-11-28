@@ -3,7 +3,7 @@ import { createPlayer } from './player.js';
 import { showStatus, renderList, renderSources } from './ui.js';
 
 const search = document.getElementById('search');
-const player = createPlayer(document.getElementById('video'), showStatus);
+const player = createPlayer(document.getElementById('video'), document.getElementById('frame'), showStatus);
 let channels = [];
 let current = null;
 let source = 0;
@@ -18,7 +18,7 @@ function select(channel, index = 0) {
   source = index;
   refreshList();
   renderSources(channel, index, i => select(channel, i));
-  player.load(channel.sources[index]);
+  player.load(channel.sources[index], channel.type);
 }
 
 search.addEventListener('input', refreshList);

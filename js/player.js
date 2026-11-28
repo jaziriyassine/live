@@ -1,4 +1,4 @@
-export function createPlayer(video, onStatus) {
+export function createPlayer(video, frame, onStatus) {
   let hls = null;
   let events = null;
 
@@ -9,10 +9,20 @@ export function createPlayer(video, onStatus) {
     video.pause();
     video.removeAttribute('src');
     video.load();
+    frame.removeAttribute('src');
+    frame.hidden = true;
+    video.hidden = false;
   }
 
-  function load(url) {
+  function load(url, type) {
     destroy();
+    if (type === 'youtube') {
+      video.hidden = true;
+      frame.hidden = false;
+      frame.src = url;
+      onStatus('');
+      return;
+    }
     events = new AbortController();
     const { signal } = events;
     onStatus('loading');
